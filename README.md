@@ -93,6 +93,8 @@ websockets-03-sockets-and-socketArray/
 ├── package.json
 ├── tsconfig.json
 └── README.md
+
+```
 🔍 Key Concepts Covered
 
 Persistent WebSocket connections
